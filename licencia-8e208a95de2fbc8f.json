@@ -2,7 +2,7 @@
   "app": "pregecsa-control-accesos",
   "version": 1,
   "estado": "activa",
-  "caducidad": "2026-12-24T23:59:59+01:00",
+  "caducidad": "2027-01-24T23:59:59+01:00",
   "algoritmo": "ECDSA-P256-SHA256",
-  "firma": "MEUCIQDPFQ/Ii7isnPk0Pr0awNVu8XcxUtBN03fV3y9w5iKvPAIgJf5SQ/YAfFqRvqUegWhCQT07PcQqewbE12CEN7C71fA="
+  "firma": "MEYCIQCotD4N1qWQgLxBkuZG/pkcbRGWpbzsssXDvSC9nbA7hAIhAP1V3pMyayEnp8+2hq8geMuqDvssCuGE0O97OI3RtocX"
 }
