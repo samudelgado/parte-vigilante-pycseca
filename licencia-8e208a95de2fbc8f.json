@@ -1,0 +1,8 @@
+{
+  "app": "pregecsa-control-accesos",
+  "version": 1,
+  "estado": "activa",
+  "caducidad": "2027-01-24T23:59:59+01:00",
+  "algoritmo": "ECDSA-P256-SHA256",
+  "firma": "MEUCIQCUBZhFIjiW1R2hdyFwKaIH+ptchsyaqvbYHtyNRydHegIgRuSv+QCAMxSxMLJzcPWwor3pmE9GYJXIp2kU28a5MiU="
+}
