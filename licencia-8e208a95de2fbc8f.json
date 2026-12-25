@@ -1,8 +1,8 @@
 {
   "app": "pregecsa-control-accesos",
   "version": 1,
-  "estado": "bloqueada",
+  "estado": "activa",
   "caducidad": "2027-01-24T23:59:59+01:00",
   "algoritmo": "ECDSA-P256-SHA256",
-  "firma": "MEUCICejnjC0k/TzSaMUIT4q8q2aw5QHAC9YoGH6pz3VX2XQAiEAsfh7bVbrKQfWmfpWgbx9OaIOxq/NyRsVv6UHQk28aVU="
+  "firma": "MEYCIQCotD4N1qWQgLxBkuZG/pkcbRGWpbzsssXDvSC9nbA7hAIhAP1V3pMyayEnp8+2hq8geMuqDvssCuGE0O97OI3RtocX"
 }
